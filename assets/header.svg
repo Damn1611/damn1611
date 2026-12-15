@@ -14,10 +14,10 @@
     <style>
       .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
       .hero{font-size:150px;font-weight:800;letter-spacing:-6px;fill:#efe9de}
-      .dim{fill:#8a847a;font-size:16px}
+      .dim{fill:#8a847a;font-size:21px}
       .acc{fill:#f4a6c0}
-      .term{font-size:30px;font-weight:600;fill:#efe9de;opacity:0}
-      .tag{font-size:13px;fill:#f4a6c0;opacity:0;letter-spacing:2px}
+      .term{font-size:36px;font-weight:600;fill:#efe9de;opacity:0}
+      .tag{font-size:17px;fill:#f4a6c0;opacity:0;letter-spacing:2px}
       .lead{fill:none;stroke:#f4a6c0;stroke-width:2;stroke-dasharray:420;stroke-dashoffset:420}
       .dot{fill:#f4a6c0;opacity:0}
       .caret{animation:blink 1s steps(1) infinite}
@@ -109,6 +109,6 @@
 
   <!-- footer line -->
   <line x1="48" x2="1152" y1="262" y2="262" stroke="#efe9de" stroke-opacity=".09"/>
-  <text class="mono dim" x="48" y="290">software engineer <tspan class="acc">/</tspan> infra, tooling, graphics, bots</text>
+  <text class="mono dim" x="48" y="290">software engineer <tspan class="acc">/</tspan> infra, graphics, bots</text>
   <text class="mono dim" x="1152" y="290" text-anchor="end">build damn good software</text>
 </svg>

@@ -9,26 +9,41 @@
 
 ```ts
 const damn = {
-  role:    "software engineer",
-  focus:   ["infrastructure", "internal tooling", "realtime graphics", "bots at scale"],
-  homelab: "EPYC 7542 / Proxmox / 10G UniFi",
-  next:    ["tech lead", "architect"],
-  offline: ["Aprilia RS 660", "3D printing", "ARGs"],
+  role:  "software engineer",
+  focus: ["infra", "tooling",
+          "graphics", "bots"],
+  lab:   "EPYC 7542 / Proxmox",
+  next:  ["tech lead", "architect"],
+  afk:   ["RS 660", "3D printing",
+          "ARGs"],
 };
 ```
 
 ### `> ls ~/projects`
 
-| | project | what it is | stack |
-|:-:|---|---|---|
-| 🕳️ | **black-hole-sim** | Real-time Kerr black hole renderer. Traces null geodesics per pixel on the GPU, every effect follows from GR. | `C++` `Vulkan` `Slang` |
-| 🛡️ | **puremaiden** | Discord moderation bot running a 150k+ member server. | `TypeScript` `discord.js` `PostgreSQL` `Drizzle` |
-| 🛰️ | **damn.osint** | OSINT platform with a Go backend and a React frontend. | `Go` `React` `Vite` `Docker` |
-| 📡 | **copsmasher** | Pocket RF detector for TETRA bursts, about 1/40th the price of the commercial one. | `C++` `ESP32-S3` `CC1101` |
-| 👁️ | **roblox-watcher** | Discord bot that tracks Roblox presence, badges and friends. One static binary. | `Go` `SQLite` |
-| 📈 | **senatestocker** | Tracks and visualises US Senate stock trades. | `Python` `FastAPI` `React` |
-| ⚖️ | **DamnTrader** | Cost-aware research pipeline for intraday strategies. | `Python` `pandas` `MT5` |
-| 🌐 | **damn.black** | My corner of the web. WebGL, shaders, too much time spent on hover states. | `TypeScript` `Three.js` |
+**🕳️ black-hole-sim** &nbsp;`C++` `Vulkan` `Slang`<br/>
+Real-time Kerr black hole renderer. Traces null geodesics per pixel on the GPU, every effect follows from GR.
+
+**🛡️ puremaiden** &nbsp;`TypeScript` `discord.js` `PostgreSQL`<br/>
+Discord moderation bot running a 150k+ member server.
+
+**🛰️ damn.osint** &nbsp;`Go` `React` `Docker`<br/>
+OSINT platform with a Go backend and a React frontend.
+
+**📡 copsmasher** &nbsp;`C++` `ESP32-S3` `CC1101`<br/>
+Pocket RF detector for TETRA bursts, about 1/40th the price of the commercial one.
+
+**👁️ roblox-watcher** &nbsp;`Go` `SQLite`<br/>
+Discord bot that tracks Roblox presence, badges and friends. One static binary.
+
+**📈 senatestocker** &nbsp;`Python` `FastAPI` `React`<br/>
+Tracks and visualises US Senate stock trades.
+
+**⚖️ DamnTrader** &nbsp;`Python` `pandas` `MT5`<br/>
+Cost-aware research pipeline for intraday strategies.
+
+**🌐 damn.black** &nbsp;`TypeScript` `Three.js`<br/>
+My corner of the web. WebGL, shaders, too much time spent on hover states.
 
 ### `> cat stack.txt`
 
@@ -52,7 +67,9 @@ const damn = {
 
 ```
 $ uptime
- building damn good software since forever. currently: making a black hole look right at 4K.
+ building damn good software.
+ currently: making a black hole
+ look right at 4K.
 ```
 
 </sub>
