@@ -1,38 +1,75 @@
-# Hi there 👋, I'm Damn.
+<a href="https://damn.black"><img src="./assets/header.svg" alt="damn, software engineer" width="100%"/></a>
 
-[![Website](https://img.shields.io/website?label=damn.black&style=for-the-badge&url=https%3A%2F%2Fdamn.black)](https://damn.black)
+<p align="center">
+  <a href="https://damn.black"><img src="https://img.shields.io/badge/damn.black-0c0b0b?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNiIgZmlsbD0iI2Y0YTZjMCIvPjwvc3ZnPg==" alt="damn.black"/></a>
+  <img src="https://img.shields.io/badge/status-building-f4a6c0?style=flat-square&labelColor=0c0b0b" alt="status: building"/>
+</p>
 
+<br/>
 
+```ts
+const damn = {
+  role:  "software engineer",
+  focus: ["infra", "tooling",
+          "graphics", "bots"],
+  lab:   "EPYC 7542 / Proxmox",
+  next:  ["tech lead", "architect"],
+  afk:   ["RS 660", "3D printing",
+          "ARGs"],
+};
+```
 
-## I'm a Developer and Gamer! 💸
+### `> ls ~/projects`
 
-- 🌱 I’m still learning every day 
-- 👯 I’m looking for some fun jobs on the side
-- 🥅 Future Goals: Learn more about web3 and pick up a C language
+**🕳️ black-hole-sim** &nbsp;`C++` `Vulkan` `Slang`<br/>
+Real-time Kerr black hole renderer. Traces null geodesics per pixel on the GPU, every effect follows from GR.
 
-### 💾 Languages and Tools:
+**🛡️ puremaiden** &nbsp;`TypeScript` `discord.js` `PostgreSQL`<br/>
+Discord moderation bot running a 150k+ member server.
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
-<img align="left" alt="HTML5" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="padding-right:10px;" />
-<img align="left" alt="CSS3" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Sass" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" style="padding-right:10px;" />
-<img align="left" alt="JavaScript" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="padding-right:10px;" />
-<img align="left" alt="GraphQL" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" style="padding-right:10px;" />
-<img align="left" alt="Node.js" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" style="padding-right:10px;" />
-<img align="left" alt="MongoDB" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="padding-right:10px;" />
-<img align="left" alt="MySQL" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Git" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="padding-right:10px;" />
-<img align="left" alt="GitHub" width="26px" src="https://user-images.githubusercontent.com/3369400/139448065-39a229ba-4b06-434b-bc67-616e2ed80c8f.png" style="padding-right:10px;" />
+**🛰️ damn.osint** &nbsp;`Go` `React` `Docker`<br/>
+OSINT platform with a Go backend and a React frontend.
 
-<br />
-<br />
+**📡 copsmasher** &nbsp;`C++` `ESP32-S3` `CC1101`<br/>
+Pocket RF detector for TETRA bursts, about 1/40th the price of the commercial one.
 
-### :information_source: Some Info:
-<details>
-  <summary>⚡ GitHub Stats</summary>
+**👁️ roblox-watcher** &nbsp;`Go` `SQLite`<br/>
+Discord bot that tracks Roblox presence, badges and friends. One static binary.
 
-  <img align="left" alt="Damn's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Damn1611&show_icons=true&hide_border=false&title_color=ff652f&icon_color=FFE400&bg_color=09131B&text_color=ffffff&border_color=0c1a25" />
+**📈 senatestocker** &nbsp;`Python` `FastAPI` `React`<br/>
+Tracks and visualises US Senate stock trades.
 
-</details>
+**⚖️ DamnTrader** &nbsp;`Python` `pandas` `MT5`<br/>
+Cost-aware research pipeline for intraday strategies.
 
+**🌐 damn.black** &nbsp;`TypeScript` `Three.js`<br/>
+My corner of the web. WebGL, shaders, too much time spent on hover states.
+
+### `> cat stack.txt`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,rust,bash,powershell&theme=dark&perline=8" alt="languages"/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,threejs,tailwind,vite,fastapi,discordjs&theme=dark&perline=8" alt="frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,linux,ubuntu,cmake,arduino,git&theme=dark&perline=8" alt="infra and tools"/>
+</p>
+
+<!--
+  3D TREE SLOT
+  GitHub strips all JS from READMEs, so WebGL can't run here.
+  Drop a looping recording of the tree in assets/ and uncomment:
+
+<p align="center">
+  <a href="https://damn.black"><img src="./assets/tree.webp" alt="the damn.black tree" width="420"/></a>
+</p>
+-->
+
+<sub>
+
+```
+$ uptime
+ building damn good software.
+ currently: making a black hole
+ look right at 4K.
+```
+
+</sub>
