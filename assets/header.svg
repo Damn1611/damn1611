@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="damn, software engineer">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#efe9de" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="30%" cy="55%" r="60%">
+      <stop offset="0" stop-color="#f4a6c0" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#f4a6c0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0c0b0b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0c0b0b" stop-opacity=".9"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+      .hero{font-size:150px;font-weight:800;letter-spacing:-6px;fill:#efe9de}
+      .dim{fill:#8a847a;font-size:16px}
+      .acc{fill:#f4a6c0}
+      .term{font-size:30px;font-weight:600;fill:#efe9de;opacity:0}
+      .tag{font-size:13px;fill:#f4a6c0;opacity:0;letter-spacing:2px}
+      .lead{fill:none;stroke:#f4a6c0;stroke-width:2;stroke-dasharray:420;stroke-dashoffset:420}
+      .dot{fill:#f4a6c0;opacity:0}
+      .caret{animation:blink 1s steps(1) infinite}
+      .scan{animation:scan 6s linear infinite}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(340px)}}
+
+      /* 5 terms, 3s each, 15s loop */
+      .t{animation:term 15s infinite}
+      .l{animation:lead 15s infinite}
+      .d{animation:dot 15s infinite}
+      .g{animation:term 15s infinite}
+      .t1,.l1,.d1,.g1{animation-delay:0s}
+      .t2,.l2,.d2,.g2{animation-delay:3s}
+      .t3,.l3,.d3,.g3{animation-delay:6s}
+      .t4,.l4,.d4,.g4{animation-delay:9s}
+      .t5,.l5,.d5,.g5{animation-delay:12s}
+      @keyframes lead{0%{stroke-dashoffset:420}6%{stroke-dashoffset:0}17%{stroke-dashoffset:0}20%,100%{stroke-dashoffset:-420}}
+      @keyframes dot{0%,4%{opacity:0}6%,17%{opacity:1}20%,100%{opacity:0}}
+      @keyframes term{0%,5%{opacity:0;transform:translateX(-8px)}8%,17%{opacity:1;transform:translateX(0)}20%,100%{opacity:0;transform:translateX(8px)}}
+      .pt{font-size:14px;fill:#f4a6c0;animation:fall linear infinite}
+      @keyframes fall{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}10%{opacity:.85}85%{opacity:.6}100%{transform:translate(-120px,360px) rotate(220deg);opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0c0b0b"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#efe9de" opacity=".04"/>
+
+  <g aria-hidden="true">
+    <text class="mono pt" x="851" y="0" style="animation-duration:16.6s;animation-delay:-6.7s;font-size:20px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="616" y="0" style="animation-duration:11.9s;animation-delay:-1.0s;font-size:24px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="964" y="0" style="animation-duration:12.3s;animation-delay:-4.1s;font-size:24px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="646" y="0" style="animation-duration:16.6s;animation-delay:-10.7s;font-size:20px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="746" y="0" style="animation-duration:9.4s;animation-delay:-14.6s;font-size:20px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="1073" y="0" style="animation-duration:9.9s;animation-delay:-5.2s;font-size:24px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="1104" y="0" style="animation-duration:14.1s;animation-delay:-6.3s;font-size:20px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="730" y="0" style="animation-duration:13.0s;animation-delay:-9.0s;font-size:20px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="984" y="0" style="animation-duration:11.9s;animation-delay:-4.2s;font-size:24px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="1108" y="0" style="animation-duration:11.4s;animation-delay:-8.4s;font-size:20px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="1143" y="0" style="animation-duration:16.8s;animation-delay:-2.0s;font-size:24px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="675" y="0" style="animation-duration:16.5s;animation-delay:-7.2s;font-size:20px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">,</text>
+    <text class="mono pt" x="1231" y="0" style="animation-duration:11.8s;animation-delay:-8.4s;font-size:24px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="796" y="0" style="animation-duration:12.8s;animation-delay:-11.3s;font-size:20px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">'</text>
+    <text class="mono pt" x="1111" y="0" style="animation-duration:16.9s;animation-delay:-14.0s;font-size:20px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="875" y="0" style="animation-duration:9.2s;animation-delay:-7.8s;font-size:24px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">·</text>
+    <text class="mono pt" x="580" y="0" style="animation-duration:10.7s;animation-delay:-4.9s;font-size:24px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="1028" y="0" style="animation-duration:9.6s;animation-delay:-7.6s;font-size:20px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="1083" y="0" style="animation-duration:11.2s;animation-delay:-7.1s;font-size:20px;fill-opacity:.55;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="674" y="0" style="animation-duration:9.7s;animation-delay:-2.6s;font-size:24px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="1123" y="0" style="animation-duration:10.5s;animation-delay:-4.8s;font-size:24px;fill-opacity:.9;transform-box:fill-box;transform-origin:center">*</text>
+    <text class="mono pt" x="898" y="0" style="animation-duration:13.9s;animation-delay:-5.4s;font-size:24px;fill-opacity:.75;transform-box:fill-box;transform-origin:center">*</text>
+  </g>
+
+  <!-- top bar -->
+  <text class="mono dim" x="48" y="46">~/damn.black <tspan class="acc">$</tspan> whoami</text>
+
+  <!-- hero -->
+  <text class="mono hero" x="40" y="215" textLength="340" lengthAdjust="spacingAndGlyphs">damn</text>
+  <rect class="caret" x="398" y="200" width="46" height="14" fill="#f4a6c0"/>
+
+  <!-- leader lines from the hero out to a coding term -->
+  <g transform="translate(462 172)">
+    <path class="lead l l1" d="M0 0 C 90 0, 110 -58, 220 -58 L 300 -58"/>
+    <path class="lead l l2" d="M0 0 C 90 0, 110 -20, 220 -20 L 300 -20"/>
+    <path class="lead l l3" d="M0 0 C 90 0, 110 20, 220 20 L 300 20"/>
+    <path class="lead l l4" d="M0 0 C 90 0, 110 -40, 220 -40 L 300 -40"/>
+    <path class="lead l l5" d="M0 0 C 90 0, 110 40, 220 40 L 300 40"/>
+    <circle class="dot d d1" cx="300" cy="-58" r="4"/>
+    <circle class="dot d d2" cx="300" cy="-20" r="4"/>
+    <circle class="dot d d3" cx="300" cy="20" r="4"/>
+    <circle class="dot d d4" cx="300" cy="-40" r="4"/>
+    <circle class="dot d d5" cx="300" cy="40" r="4"/>
+  </g>
+
+  <g class="mono">
+    <text class="tag g g1" x="790" y="94">// GRAPHICS</text>
+    <text class="term t t1" x="790" y="126">null geodesics</text>
+    <text class="tag g g2" x="790" y="132">// BACKEND</text>
+    <text class="term t t2" x="790" y="164">goroutine leak</text>
+    <text class="tag g g3" x="790" y="172">// DISCORD</text>
+    <text class="term t t3" x="790" y="204">150k members</text>
+    <text class="tag g g4" x="790" y="114">// HARDWARE</text>
+    <text class="term t t4" x="790" y="146">ESP32 + CC1101</text>
+    <text class="tag g g5" x="790" y="192">// SHIPPING</text>
+    <text class="term t t5" x="790" y="224">git push --force</text>
+  </g>
+
+  <!-- footer line -->
+  <line x1="48" x2="1152" y1="262" y2="262" stroke="#efe9de" stroke-opacity=".09"/>
+  <text class="mono dim" x="48" y="290">software engineer <tspan class="acc">/</tspan> infra, tooling, graphics, bots</text>
+  <text class="mono dim" x="1152" y="290" text-anchor="end">build damn good software</text>
+</svg>
